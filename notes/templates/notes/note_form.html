@@ -1,0 +1,29 @@
+<!-- notes/templates/notes/note_form.html -->
+<!doctype html>
+<html>
+  <head>
+    <title>Note Form</title>
+  </head>
+  <body>
+    <h2>Note Form - Kishan Khatiwada</h2>
+    <form method="POST">
+      {% csrf_token %} {{ form.as_p }}
+      <button type="submit">Save</button>
+    </form>
+  </body>
+</html>
+
+<!-- notes/templates/notes/note_form.html
+<!doctype html>
+<html>
+  <head>
+    <title>Note Form</title>
+  </head>
+  <body>
+    <h2>Note Form - Kishan Khatiwada</h2>
+    <form method="POST">
+      {% csrf_token %} {{ form.as_p }}
+      <button type="submit">Save</button>
+    </form>
+  </body>
+</html> -->

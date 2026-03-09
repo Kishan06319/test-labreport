@@ -1,0 +1,14 @@
+<!-- accounts/templates/accounts/register.html -->
+<!doctype html>
+<html>
+  <head>
+    <title>User Registration</title>
+  </head>
+  <body>
+    <h2>User Registration Form - Kishan Khatiwada</h2>
+    <form method="POST">
+      {% csrf_token %} {{ form.as_p }}
+      <button type="submit">Register</button>
+    </form>
+  </body>
+</html>

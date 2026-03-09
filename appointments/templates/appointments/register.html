@@ -1,0 +1,14 @@
+<!-- appointments/templates/appointments/register.html -->
+<!doctype html>
+<html>
+  <head>
+    <title>Appointment Registration</title>
+  </head>
+  <body>
+    <h2>Appointment Registration Form - Kishan Khatiwada</h2>
+    <form method="POST" enctype="multipart/form-data">
+      {% csrf_token %} {{ form.as_p }}
+      <button type="submit">Submit</button>
+    </form>
+  </body>
+</html>

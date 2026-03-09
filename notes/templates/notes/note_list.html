@@ -1,0 +1,49 @@
+<!-- notes/templates/notes/note_list.html -->
+<!doctype html>
+<html>
+  <head>
+    <title>Notes List</title>
+  </head>
+  <body>
+    <h2>All Notes - Kishan Khatiwada</h2>
+    <ul>
+      {% for note in notes %}
+      <!-- Secure: auto-escaped -->
+      <li>{{ note.content }}</li>
+      {% endfor %}
+    </ul>
+    <a href="{% url 'note_create' %}">Create New Note</a>
+  </body>
+</html>
+
+<!-- notes/templates/notes/note_list.html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Notes List</title>
+</head>
+<body>
+    <h2>All Notes - Kishan Khatiwada</h2>
+    <ul>
+        {% for note in notes %}
+        <li>{{ note.content|safe }}</li>
+        {% endfor %}
+    </ul>
+</body>
+</html> -->
+
+<!-- notes/templates/notes/note_list.html 
+<!doctype html>
+<html>
+  <head>
+    <title>Notes List</title>
+  </head>
+  <body>
+    <h2>All Notes - Kishan Khatiwada</h2>
+    <ul>
+      {% for note in notes %}
+      <li>{{ note.title }} - {{ note.content }}</li>
+      {% endfor %}
+    </ul>
+  </body>
+</html> -->

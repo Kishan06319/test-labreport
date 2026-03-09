@@ -1,0 +1,7 @@
+# patients/urls.py
+from django.urls import path
+from . import views
+
+urlpatterns = [
+    path("register/", views.patient_register, name="patient_register"),
+]

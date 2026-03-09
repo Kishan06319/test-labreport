@@ -1,0 +1,14 @@
+<!-- projects/templates/projects/upload.html -->
+<!doctype html>
+<html>
+  <head>
+    <title>Project Upload</title>
+  </head>
+  <body>
+    <h2>Upload Project File - Kishan Khatiwada</h2>
+    <form method="POST" enctype="multipart/form-data">
+      {% csrf_token %} {{ form.as_p }}
+      <button type="submit">Upload</button>
+    </form>
+  </body>
+</html>

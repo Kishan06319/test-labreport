@@ -1,0 +1,22 @@
+<!-- students/templates/students/student_list.html -->
+<!doctype html>
+<html>
+  <head>
+    <title>Student List</title>
+  </head>
+  <body>
+    <h2>Student Records - Kishan Khatiwada</h2>
+    <table border="1">
+      <tr>
+        <th>Username</th>
+        <th>Password</th>
+      </tr>
+      {% for student in students %}
+      <tr>
+        <td>{{ student.username }}</td>
+        <td>{{ student.password }}</td>
+      </tr>
+      {% endfor %}
+    </table>
+  </body>
+</html>
